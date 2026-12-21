@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# ci-tracer runtime output
+.ci-tracer/
+traces/
+!tests/golden/**
+
+# Training artifacts (large; publish models to Hugging Face instead)
+training/outputs/
+*.gguf
+*.safetensors
+
+# Trace Viewer (Node)
+node_modules/
+viewer/dist/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

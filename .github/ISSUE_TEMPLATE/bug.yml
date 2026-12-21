@@ -1,0 +1,31 @@
+name: Bug report
+description: Something does not work as described
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+    validations:
+      required: true
+  - type: textarea
+    id: trace
+    attributes:
+      label: Trace
+      description: >
+        If ci-tracer ran, attach the trace file from .ci-tracer/traces/ (secrets are redacted,
+        but please check it before uploading).
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: "Output of: ci-tracer --version && python --version"

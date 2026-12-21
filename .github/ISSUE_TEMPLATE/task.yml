@@ -1,0 +1,35 @@
+name: Görev
+description: Yol haritasındaki bir iş
+labels: []
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Amaç
+      description: Bu iş neden gerekli? (1–3 cümle)
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Bitti tanımı
+      description: İşaretlenebilir maddeler
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: deps
+    attributes:
+      label: Bağımlılıklar
+      description: Önce bitmesi gereken issue'lar (#numara)
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Sahibi
+      options:
+        - Kişi A (sistem)
+        - Kişi B (ML)
+        - Ortak
+    validations:
+      required: true

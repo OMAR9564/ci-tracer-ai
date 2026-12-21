@@ -1,0 +1,29 @@
+# Each path's owner is requested as reviewer automatically.
+# Owners are NOT required to approve (only 1 approval from anyone is required),
+# so you can still merge changes to your own files with your partner's review.
+# USER_A = systems (sandbox, recorder, replay, shells, viewer)
+# USER_B = ML (factory, agent loop, LLM client, training, eval)
+
+*                               @erdemaksoy @OMAR9564
+
+/schema/trace-v1.json           @erdemaksoy
+/schema/case-v1.json            @OMAR9564
+/src/ci_tracer/types.py         @erdemaksoy @OMAR9564
+
+/src/ci_tracer/cli.py           @erdemaksoy
+/src/ci_tracer/config.py        @erdemaksoy
+/src/ci_tracer/agent/tools.py   @erdemaksoy
+/src/ci_tracer/sandbox/         @erdemaksoy
+/src/ci_tracer/trace/           @erdemaksoy
+/src/ci_tracer/pytest_plugin.py @erdemaksoy
+/action/                        @erdemaksoy
+/viewer/                        @erdemaksoy
+
+/src/ci_tracer/llm.py           @OMAR9564
+/src/ci_tracer/agent/loop.py    @OMAR9564
+/src/ci_tracer/agent/prompts.py @OMAR9564
+/src/ci_tracer/cases.py         @OMAR9564
+/src/ci_tracer/eval/            @OMAR9564
+/factory/                       @OMAR9564
+/training/                      @OMAR9564
+/benchmarks/                    @OMAR9564

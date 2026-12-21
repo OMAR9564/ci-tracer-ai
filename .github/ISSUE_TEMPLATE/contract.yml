@@ -1,0 +1,44 @@
+name: Sözleşme değişikliği
+description: Trace formatı, vaka formatı veya modüller arası arayüz değişikliği
+labels: ["sözleşme"]
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: Ne değişiyor?
+      options:
+        - schema/trace-v1.json
+        - schema/case-v1.json
+        - Modüller arası Python arayüzü
+        - Ajanın araç listesi
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Önerilen değişiklik
+      description: Eski hal → yeni hal. Örnek JSON veya fonksiyon imzası.
+    validations:
+      required: true
+  - type: dropdown
+    id: breaking
+    attributes:
+      label: Geriye uyumlu mu?
+      options:
+        - Evet, yeni isteğe bağlı alan (sürüm değişmez)
+        - Hayır, schema_version artar ve dönüştürücü gerekir
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Neden?
+    validations:
+      required: true
+  - type: checkboxes
+    id: approvals
+    attributes:
+      label: Onaylar (ikisi de işaretlenmeden PR açılmaz)
+      options:
+        - label: Kişi A onayladı
+        - label: Kişi B onayladı
